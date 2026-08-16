@@ -280,7 +280,7 @@ export const BillingView: React.FC<BillingViewProps> = ({
     };
   };
 
-  // Download / Save Bill PDF handler (also logs sale as completed bill)
+  // Download / Save Bill PDF handler (generates PDF without completing sale)
   const handleDownloadPDF = async () => {
     if (cart.length === 0) {
       return alert('Cannot save empty bill. Please add items to the bill first.');
@@ -294,10 +294,7 @@ export const BillingView: React.FC<BillingViewProps> = ({
 
     const bill = buildCurrentBillObject();
 
-    // Log completed sale
-    onCompleteSale(bill);
-
-    // Save PDF
+    // Save PDF only (do not increment invoice counter)
     await generateInvoicePDF(bill, 'download', paperSize);
 
     // Reset Form for next billing
