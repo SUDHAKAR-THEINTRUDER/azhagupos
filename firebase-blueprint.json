@@ -1,0 +1,96 @@
+{
+  "entities": {
+    "products": {
+      "title": "Products",
+      "description": "Inventory products",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "name": { "type": "string" },
+        "internalStockName": { "type": "string" },
+        "category": { "type": "string" },
+        "stock": { "type": "number" },
+        "mrp": { "type": "number" },
+        "sellingPrice": { "type": "number" },
+        "costPrice": { "type": "number" }
+      }
+    },
+    "bills": {
+      "title": "Bills",
+      "description": "Sales bills and invoices",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "invoiceNo": { "type": "number" },
+        "date": { "type": "string" },
+        "customerName": { "type": "string" },
+        "customerMobile": { "type": "string" },
+        "total": { "type": "number" },
+        "paidAmount": { "type": "number" },
+        "balance": { "type": "number" },
+        "paymentMethod": { "type": "string" },
+        "timestamp": { "type": "number" }
+      }
+    },
+    "suppliers": {
+      "title": "Suppliers",
+      "description": "Suppliers and vendor records",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "vendorName": { "type": "string" }
+      }
+    },
+    "expenses": {
+      "title": "Expenses",
+      "description": "Expense entries",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "title": { "type": "string" },
+        "amount": { "type": "number" }
+      }
+    },
+    "customers": {
+      "title": "Customers",
+      "description": "Customer list",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" },
+        "name": { "type": "string" }
+      }
+    },
+    "categories": {
+      "title": "Categories",
+      "description": "Product categories",
+      "type": "object",
+      "properties": {
+        "value": { "type": "array" }
+      }
+    },
+    "creditLogs": {
+      "title": "Credit Logs",
+      "description": "Credit records",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" }
+      }
+    },
+    "activities": {
+      "title": "Activities",
+      "description": "Activity log",
+      "type": "object",
+      "properties": {
+        "id": { "type": "number" }
+      }
+    },
+    "nextInvNum": {
+      "title": "Next Invoice Number",
+      "description": "Invoice sequence counter",
+      "type": "object",
+      "properties": {
+        "value": { "type": "number" }
+      }
+    }
+  }
+}
