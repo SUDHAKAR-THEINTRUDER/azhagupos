@@ -1,6 +1,0 @@
-{
-  "name": "Azhagu Accessories & Mobiles POS",
-  "description": "Azhagu Accessories & Mobiles Premium POS System v5.0 with billing, inventory, supplier, and expense management.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
